@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dotnet build:*)",
+      "mcp__learning-goals__add_learning_goal",
+      "mcp__learning-goals__get_all_learning_goals",
+      "mcp__learning-goals__update_learning_goal",
+      "Bash(dotnet test:*)"
+    ]
+  }
+}
